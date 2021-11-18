@@ -1,5 +1,3 @@
-# How does it work.
-
 ## Open the editor
 Creating templates is quite easy.
 Make sure that you stand on a memorable spot. You will need to stand on this spot when you export in the end. So take a spot at the corner or the center or your structure.\
