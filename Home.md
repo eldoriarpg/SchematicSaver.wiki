@@ -92,3 +92,37 @@ Your structure is now saved with your namespace and a unique id.
 You can check your exported schematics with `schemexp paste <namepsace> <id>`. Schematics will be pasted in your view direction and are expanding to the right.
 
 ![](https://imgur.com/ewE6WR8.png)
+
+# Advanced Usage
+## Overriding schematics
+`schemexp export <namespace> <id> -f` overrides an already exported id.
+
+## Modify pasting
+You can modify the gaps between the pasted schematics. The values can be changed in the config and with flags on the paste command.\
+`-r [num]` changes the row offset\
+`-c [num]` changes the column offset\
+`-m [num]` changes the offset between id pastes when using batch pasting
+
+## Batch pasting
+`schemexp paste <namespace>` pastes all schematics of a namespace.
+
+Use `-g types` to group types and variants together or `-g id` to post every id together.
+
+## Permissions
+| Permission | Usage |
+| ---- | ---- |
+| schemsaver.schematictemplate.create | Create templates |
+| schemsaver.schematictemplate.edit | Edit templates |
+| schemsaver.schematictemplate.edit.override | Edit linked templates |
+| schemsaver.schematicexport.delete | Delete exported schematics |
+| schemsaver.schematicexport.delete.all | All deletion actions |
+| schemsaver.schematicexport.delete.namespace | Deletion of a namespace |
+| schemsaver.schematicexport.delete.id | Deletion of an id in a namespace |
+| schemsaver.schematicexport.delete.type | Deletion of an type in an id in a namespace |
+| schemsaver.schematicexport.delete.variant | Allows deletion just variants |
+| schemsaver.schematicexport.delete | Delete exported schematics |
+| schemsaver.schematicexport.export | Export schematics |
+| schemsaver.schematicexport.export.override | Export schematics and override existings |
+| schemsaver.schematicexport.namespace.add | Adding a namespace |
+| schemsaver.schematicexport.namespace.remove | Remove a namespace |
+| schemsaver.schematicexport.namespace.show | Showing boundaries of a namespace |
