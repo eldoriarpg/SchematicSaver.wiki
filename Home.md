@@ -108,7 +108,7 @@ You can modify the gaps between the pasted schematics. The values can be changed
 
 Use `-g types` to group types and variants together or `-g id` to post every id together.
 
-## Permissions
+# Permissions
 | Permission | Usage |
 | ---- | ---- |
 | schemsaver.schematictemplate.create | Create templates |
